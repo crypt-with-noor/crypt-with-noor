@@ -1,157 +1,234 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B20,100:00FF41&height=220&section=header&text=CRYPT%20WITH%20NOOR&fontSize=45&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Explore%20%7C%20Build%20%7C%20Secure&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050807,50:102820,100:050807&text=NOOR%20ZAHRA&fontSize=65&fontColor=7FFFD4&stroke=40826D&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=C%20R%20Y%20P%20T%20%20%20W%20I%20T%20H%20%20%20N%20O%20O%20R&descSize=13&descAlignY=68"/>
 
-<a href="https://github.com/crypt-with-noor">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;C%2B%2B+Developer;Network+Security+Enthusiast;Think.+Build.+Secure.;Always+Learning+Always+Evolving" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=17&duration=3000&pause=1200&color=7FFFD4&center=true&vCenter=true&width=650&lines=Exploring+the+art+of+digital+defense.;Building+with+purpose.;Code.+Protect.+Evolve." />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=crypt-with-noor&label=PROFILE+VISITORS&color=008F39&style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PAKISTAN-LAHORE-102820?style=flat-square&labelColor=080F0D&color=102820"/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00FF41?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/FIELD-CYBERSECURITY-102820?style=flat-square&labelColor=080F0D"/>
+
+<img src="https://komarev.com/ghpvc/?username=crypt-with-noor&label=VISITORS&color=102820&style=flat-square"/>
 
 </div>
 
----
-
-## ⌬ SYSTEM INITIALIZATION
-
-```bash
-┌──(noor㉿cyberspace)-[~]
-└─$ whoami
-
-Name        : Noor Zahra
-Alias       : crypt-with-noor
-Location    : Lahore, Pakistan
-Education   : University of Lahore
-Domain      : Cybersecurity
-Languages   : C++ | Python
-Focus       : Network Security
-Status      : Learning & Building
-Mission     : Build. Protect. Evolve.
-
-┌──(noor㉿cyberspace)-[~]
-└─$ echo "Security is a mindset, not a tool."
-```
-
----
-
-## ◈ ABOUT ME
-
-I am an aspiring Cybersecurity Engineer passionate about
-building secure systems and transforming security concepts
-into practical solutions.
-
-- 🔐 Exploring Cybersecurity and Network Security
-- 💻 Building C++ security-focused projects
-- 🌐 Learning Computer Networking
-- 🐧 Exploring Linux environments
-- 🛡️ Interested in Threat Detection and Secure Coding
-- 🎯 Mission: Make the digital world more secure
-
----
-
-## ◈ TECH ARSENAL
+<br>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,linux,ubuntu,git,github,bash,windows&theme=dark"/>
+<sub>01 / THE IDENTITY</sub>
 
-<br><br>
+<h2>Beyond the code.</h2>
 
-<img src="https://img.shields.io/badge/Network_Security-000000?style=for-the-badge&logo=cisco&logoColor=00FF41"/>
-
-<img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41"/>
-
-<img src="https://img.shields.io/badge/OOP-000000?style=for-the-badge&logo=cplusplus&logoColor=00FF41"/>
-
-<img src="https://img.shields.io/badge/Secure_Coding-000000?style=for-the-badge&logo=shield&logoColor=00FF41"/>
+<i>Curiosity is where security begins.</i>
 
 </div>
 
+<br>
+
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+<h3>Hey, I'm Noor.</h3>
+
+A cybersecurity student based in Lahore, Pakistan.
+
+I am exploring the intersection of programming, network security and digital defense.
+
+My goal is to transform technical knowledge into practical, secure and meaningful solutions.
+
+<br>
+
+<code>University of Lahore</code>
+
+<code>Cybersecurity Student</code>
+
+<code>Learning by Building</code>
+
+</td>
+<td width="40%" align="center">
+
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<sub>02 / SYSTEM PROFILE</sub>
+
+<h2>Inside my terminal.</h2>
+
+</div>
+
+```yaml
+identity:
+  name: Noor Zahra
+  alias: crypt-with-noor
+  location: Lahore, Pakistan
+
+environment:
+  languages: [C++, Python]
+  domain: Cybersecurity
+  focus: Network Security
+  learning: Linux, Secure Coding
+
+philosophy:
+  curiosity: unlimited
+  progress: continuous
+  mission: build secure solutions
+```
+
+<br>
+
+<div align="center">
+
+<sub>03 / THE TOOLKIT</sub>
+
+<h2>Technology & Tools</h2>
+
+<sub>THE TOOLS BEHIND THE WORK</sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=cpp,python,linux,ubuntu,git,github&theme=dark&perline=6"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Network_Security-0D1713?style=for-the-badge&logo=cisco&logoColor=7FFFD4"/>
+
+<img src="https://img.shields.io/badge/Secure_Coding-0D1713?style=for-the-badge&logo=hackthebox&logoColor=7FFFD4"/>
+
+<img src="https://img.shields.io/badge/OOP-0D1713?style=for-the-badge&logo=cplusplus&logoColor=7FFFD4"/>
+
+</div>
+
+<br>
+
 ---
 
-## ◈ FEATURED PROJECTS
+<div align="center">
 
-| Project | Description | Status |
-|:---|:---|:---:|
-| 🔐 **PRIVIX** | Privacy and security-focused C++ project | In Development |
-| 🌐 **Net Guard** | Network security learning project | In Development |
+<sub>04 / SELECTED WORK</sub>
+
+<h2>Ideas into reality.</h2>
+
+<sub>EXPERIMENTS IN CODE AND SECURITY</sub>
+
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>PROJECT / 001</sub>
+
+<h2>PRIVIX</h2>
+
+Privacy. Protection. Security.
+
+A C++ project exploring privacy and security-focused solutions.
+
+<br>
+
+<img src="https://img.shields.io/badge/C++-102820?style=flat-square&logo=cplusplus&logoColor=7FFFD4"/>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>PROJECT / 002</sub>
+
+<h2>NET GUARD</h2>
+
+Observe. Analyze. Defend.
+
+A practical exploration of networking and cybersecurity concepts.
+
+<br>
+
+<img src="https://img.shields.io/badge/NETWORK_SECURITY-102820?style=flat-square&logo=cisco&logoColor=7FFFD4"/>
+
+</td>
+</tr>
+</table>
+
+<br>
 
 <div align="center">
 
 <a href="https://github.com/crypt-with-noor?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-102820?style=for-the-badge&logo=github&logoColor=7FFFD4"/>
 </a>
 
 </div>
 
----
-
-## ◈ CURRENT LEARNING PATH
-
-```text
-[01] Object-Oriented Programming
-[02] Computer Networking
-[03] Linux Fundamentals
-[04] Cybersecurity Fundamentals
-[05] Secure Software Development
-[06] Threat Detection
-```
+<br>
 
 ---
-
-## ◈ GITHUB INTELLIGENCE
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=crypt-with-noor&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000"/>
+<sub>05 / DIGITAL FOOTPRINT</sub>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crypt-with-noor&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000"/>
+<h2>Progress in motion.</h2>
+
+<sub>EVERY COMMIT TELLS A STORY</sub>
 
 <br><br>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=crypt-with-noor&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=crypt-with-noor&show_icons=true&bg_color=0D1117&title_color=7FFFD4&text_color=B5C9C0&icon_color=7FFFD4&hide_border=true&border_radius=15"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crypt-with-noor&layout=compact&bg_color=0D1117&title_color=7FFFD4&text_color=B5C9C0&hide_border=true&border_radius=15"/>
+
+<br><br>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=crypt-with-noor&hide_border=true&background=0D1117&ring=7FFFD4&fire=7FFFD4&currStreakLabel=7FFFD4&sideLabels=B5C9C0&dates=72867D&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+<br><br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=crypt-with-noor&bg_color=0D1117&color=7FFFD4&line=40826D&point=FFFFFF&area=true&area_color=102820&hide_border=true&custom_title=Contribution%20Timeline"/>
 
 </div>
 
----
-
-## ◈ CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=crypt-with-noor&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
+<br>
 
 ---
 
-## ◈ ESTABLISH CONNECTION
-
 <div align="center">
 
-<a href="https://github.com/crypt-with-noor">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF41"/>
-</a>
+<sub>06 / OPEN CONNECTION</sub>
+
+<h2>Let's connect.</h2>
+
+<i>Always open to learning, collaboration and new ideas.</i>
+
+<br><br>
 
 <a href="mailto:nz2312164@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/EMAIL_ME-102820?style=for-the-badge&logo=gmail&logoColor=7FFFD4"/>
 </a>
 
-</div>
+<a href="https://github.com/crypt-with-noor">
+<img src="https://img.shields.io/badge/FOLLOW_ME-102820?style=for-the-badge&logo=github&logoColor=7FFFD4"/>
+</a>
 
----
+<br><br><br>
 
-<div align="center">
+<i>"The future belongs to those who build it securely."</i>
 
-### "Think like an attacker. Build like a defender."
+<br><br>
 
-`ACCESS GRANTED // WELCOME TO MY DIGITAL SPACE`
+<sub>DESIGNED WITH PURPOSE • CRYPT WITH NOOR</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B20,100:00FF41&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:050807,50:102820,100:050807"/>
 
 </div>
